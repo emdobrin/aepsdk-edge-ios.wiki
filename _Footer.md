@@ -1,0 +1,1 @@
+For more details, see the [Adobe Experience Platform Edge Network](https://aep-sdks.gitbook.io/docs/foundation-extensions/experience-platform-extension) docs. 
